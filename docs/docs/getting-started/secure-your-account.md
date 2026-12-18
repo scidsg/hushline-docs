@@ -6,7 +6,7 @@ title: Secure Your Account
 
 ## Step 1. Enable Two-Factor Authentication
 
-Enhance your security by enabling 2FA. In **Settings > Authentication > Two-Factor Authentication**, click **Enable 2FA**.
+Enhance your security by enabling 2FA. In **Settings > Authentication > Multi-Factor Authentication**, select **Add Authenticator App**.
 
 ![Enable 2FA](/img/screenshots/artvandelay/auth-artvandelay-settings-auth-desktop-light-fold.png)
 
