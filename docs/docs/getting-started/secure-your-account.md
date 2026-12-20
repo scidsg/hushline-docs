@@ -16,9 +16,9 @@ Download an authenticator app like Google Authenticator or Aegis, scan the QR co
 
 ![Scan QR](/img/screenshots/artvandelay/auth-artvandelay-enable-2fa-desktop-light-fold.png)
 
-## Step 3. Log in Again
+## Step 3. Save Your Recovery Codes
 
-After 2FA setup, you’ll be logged out. Log back in and enter the new code from your authenticator app.
+Save the recovery codes when they are shown. Each code can restore account access once, but recovery codes do not recover encrypted message history. Keep them somewhere separate from your authentication device.
 
 ---
 
