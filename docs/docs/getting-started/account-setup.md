@@ -28,11 +28,11 @@ Messages will be delivered to your Proton inbox and auto-decrypted. If you don�
 
 Prefer Gmail or no email forwarding? Use [Mailvelope](https://mailvelope.com/en/help#installation). After creating your PGP keypair, export your public key and paste it into the text area labeled “Or, Add Your Public PGP Key Manually.” Finally, click “+ Authorize this domain” in the Mailvelope menu.
 
-## Step 3. Enable Message Forwarding
+## Step 3. Add a Notification Recipient
 
-Forward messages so you don’t have to log back in. For Proton Mail, use your new Proton email. For Gmail users with Mailvelope, click the red Mailvelope seal in your inbox and enter your key password.
+In **Settings > Notifications**, enable email notifications, then select **Add Recipient**. Add the notification recipient address and configure its PGP key if needed. Notification recipient addresses stay private and are never shown on your public tip line.
 
-![Email](/img/screenshots/artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png)
+![Notifications settings](/img/screenshots/artvandelay/auth-artvandelay-settings-notifications-desktop-light-fold.png)
 
 ---
 
