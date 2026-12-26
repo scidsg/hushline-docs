@@ -10,7 +10,7 @@ New user onboarding is a guided, four-step process that will result in a fully f
 
 ## Step 1. Add Information About Yourself
 
-Add a clear bio, extra links, or your Signal username to help your community.
+Add a display name and a short bio to tell whistleblowers who you are and how you can help.
 
 ![Settings](/img/screenshots/newman/auth-newman-onboarding-profile-desktop-light-fold.png)
 
