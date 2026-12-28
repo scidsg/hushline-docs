@@ -24,7 +24,7 @@ The export is comprehensive. No records are omitted, summarized, or modified.
 
 ## Optional PGP Encryption
 
-If you have uploaded a public PGP key, encryption is enabled by default.
+To request PGP encryption for the export, select **Encrypt export with my PGP key** before downloading.
 
 When enabled:
 
